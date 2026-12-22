@@ -1,4 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:075985,100:38BDF8&height=200&section=header&text=Mostafa%20Omara&fontSize=48&fontColor=FFFFFF&fontAlignY=36&desc=Flutter%20Developer%20%7C%20Mobile%20%26%20Web&descSize=18&descAlignY=57&animation=fadeIn"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6&height=200&section=header&text=Mostafa%20Omara&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Flutter%20Developer%20%7C%20Mobile%20and%20Web&descAlignY=55&descSize=18" alt="Mostafa Omara"/>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=550&lines=Cross-Platform+Application+Development;Clean+Architecture+%26+Business+Logic;Performance+Optimization;Native+SDKs+%26+Platform+Integration" alt="Developer specialties" />
